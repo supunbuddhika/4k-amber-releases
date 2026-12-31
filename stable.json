@@ -1,11 +1,11 @@
 {
-  "version": "0.1.0",
-  "notes": "The first version.\n\n- Downloads videos from YouTube, Facebook and other sites in the quality you choose, up to 4K and beyond, as MP4, MOV or MKV.\n- Whole playlists and channels: pick the videos you want, and they go into a folder of their own, in order.\n- Smart Mode downloads right away with the quality, format and folder you set once.\n- Notices when you copy a video link and asks if you want it. Paste link does the same for any other link.\n- Converts what doesn't play everywhere with the Mac's own encoder, and reconnects by itself when a site breaks off.\n- Pause, resume and cancel. Temporary files are always cleaned up.\n- A light and a dark theme, or the one of the system. Each video shows which site it came from.\n- Everything it needs is inside. yt-dlp and the app itself update themselves.",
-  "pub_date": "2026-12-30T23:59:26Z",
+  "version": "0.2.0",
+  "notes": "Every download now has a \"⋯\" menu. Right-clicking the download opens it too.\n\n- Details shows the link it came from, the quality, format, picture size, length, file size, date and where the file is. Copy the link or open the web page from there.\n- Move to… puts a finished video in any other folder or on another drive. The original is only deleted once the copy is complete, and you can stop halfway.\n- Convert… makes a new file as MP4, MOV or MKV, in H.264 or HEVC, and in a smaller size if you like. The original stays as it is.",
+  "pub_date": "2026-12-31T00:46:46Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTU1rYmljdTVwbkVNY2dpdGZFY0pUTzBtbWpEVHdyRUlxR3JyOFRXakhPY3JHeGtnQytNVjhMcUlOdk1XeDdTbWhrL2NXZktXVVNmMFU0SWx4TEhjTGRpd1JwcERIQkFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Njc1MTU5CWZpbGU6NEstQW1iZXItMC4xLjAuYXBwLnRhci5negpEdHZhVktBSCtVL09VOU9MbHAwVW4vNjdKWXU4RVM3U0JiN2tvSjlRNGl5bEdwOFNqOXR3UHN0K2JtazlTcFl2RmczdmpoR25GOVFlSkxCYUxzRjJBUT09Cg==",
-      "url": "https://github.com/supunbuddhika/4k-amber-releases/releases/download/v0.1.0/4K-Amber-0.1.0.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTU1rYmljdTVwblBkUWordVZocC9rZ2V5UlVKR1pyNTJ6ZjJ3Sit2SEN2ejJWME1zN3IweGdoSFJpdVZHdGYwYUpybldXRFZMb3dZUVRJZE1VMjJYemRubUVXUExqNlFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Njc3OTk5CWZpbGU6NEstQW1iZXItMC4yLjAuYXBwLnRhci5nego1U1VaTW5UcVdkMWdZdzlzaTVhVGtxbWVnbTB0aE5Hc29MWmFoaE5hbEI1bFVRd2NSWk1aM2RmWXhSUExOS21BK1FUS2pBYTgxZDU1NmJYclJ0aTJBUT09Cg==",
+      "url": "https://github.com/supunbuddhika/4k-amber-releases/releases/download/v0.2.0/4K-Amber-0.2.0.app.tar.gz"
     }
   }
 }
