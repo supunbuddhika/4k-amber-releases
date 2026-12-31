@@ -1,0 +1,11 @@
+{
+  "version": "0.1.0",
+  "notes": "The first version.\n\n- Downloads videos from YouTube, Facebook and other sites in the quality you choose, up to 4K and beyond, as MP4, MOV or MKV.\n- Whole playlists and channels: pick the videos you want, and they go into a folder of their own, in order.\n- Smart Mode downloads right away with the quality, format and folder you set once.\n- Notices when you copy a video link and asks if you want it. Paste link does the same for any other link.\n- Converts what doesn't play everywhere with the Mac's own encoder, and reconnects by itself when a site breaks off.\n- Pause, resume and cancel. Temporary files are always cleaned up.\n- A light and a dark theme, or the one of the system. Each video shows which site it came from.\n- Everything it needs is inside. yt-dlp and the app itself update themselves.",
+  "pub_date": "2026-12-30T23:59:26Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTU1rYmljdTVwbkVNY2dpdGZFY0pUTzBtbWpEVHdyRUlxR3JyOFRXakhPY3JHeGtnQytNVjhMcUlOdk1XeDdTbWhrL2NXZktXVVNmMFU0SWx4TEhjTGRpd1JwcERIQkFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Njc1MTU5CWZpbGU6NEstQW1iZXItMC4xLjAuYXBwLnRhci5negpEdHZhVktBSCtVL09VOU9MbHAwVW4vNjdKWXU4RVM3U0JiN2tvSjlRNGl5bEdwOFNqOXR3UHN0K2JtazlTcFl2RmczdmpoR25GOVFlSkxCYUxzRjJBUT09Cg==",
+      "url": "https://github.com/supunbuddhika/4k-amber-releases/releases/download/v0.1.0/4K-Amber-0.1.0.app.tar.gz"
+    }
+  }
+}
