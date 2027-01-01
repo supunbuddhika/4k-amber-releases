@@ -1,11 +1,11 @@
 {
-  "version": "0.2.0",
-  "notes": "Every download now has a \"⋯\" menu. Right-clicking the download opens it too.\n\n- Details shows the link it came from, the quality, format, picture size, length, file size, date and where the file is. Copy the link or open the web page from there.\n- Move to… puts a finished video in any other folder or on another drive. The original is only deleted once the copy is complete, and you can stop halfway.\n- Convert… makes a new file as MP4, MOV or MKV, in H.264 or HEVC, and in a smaller size if you like. The original stays as it is.",
-  "pub_date": "2026-12-31T00:46:46Z",
+  "version": "0.3.0",
+  "notes": "- Downloads videos from public Threads posts.\n- Posts with several videos, on Instagram and Threads: choose Whole playlist to pick the ones you want. Posts that start with a photo work too.\n- Instagram downloads are named after what the post says, instead of “Video by …”.\n- Says more clearly when a post has no video, or is only visible when you're signed in.",
+  "pub_date": "2027-01-01T07:53:09Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTU1rYmljdTVwblBkUWordVZocC9rZ2V5UlVKR1pyNTJ6ZjJ3Sit2SEN2ejJWME1zN3IweGdoSFJpdVZHdGYwYUpybldXRFZMb3dZUVRJZE1VMjJYemRubUVXUExqNlFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Njc3OTk5CWZpbGU6NEstQW1iZXItMC4yLjAuYXBwLnRhci5nego1U1VaTW5UcVdkMWdZdzlzaTVhVGtxbWVnbTB0aE5Hc29MWmFoaE5hbEI1bFVRd2NSWk1aM2RmWXhSUExOS21BK1FUS2pBYTgxZDU1NmJYclJ0aTJBUT09Cg==",
-      "url": "https://github.com/supunbuddhika/4k-amber-releases/releases/download/v0.2.0/4K-Amber-0.2.0.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRTU1rYmljdTVwbkEzUVlVQXVLYnRWTzVTNUM4emR3bXhodlphaGl5MUVNa2tkSVkxTnpYZ1lOMnBGQUtDOFVrWERUcUIybmFlc0lqbHJPSU9hTUg5V2F1VXNDaStucVFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Nzg5OTgxCWZpbGU6NEstQW1iZXItMC4zLjAuYXBwLnRhci5negpIcHlTZ0xGYzdoejJJYUVQZmNLVmp5c1pxdHFiT3JpbE9PSFl5Q09RL0puWUxXbmx2Vys5UmpCbGs1U0hvNVdaZG1zQzZIQ0JEeUQ3Y0ZZMWJ6SENEUT09Cg==",
+      "url": "https://github.com/supunbuddhika/4k-amber-releases/releases/download/v0.3.0/4K-Amber-0.3.0.app.tar.gz"
     }
   }
 }
